@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Recipe Extractor & Meal Planner</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">DeepKlarity Assignment</p>
+          <h1>Recipe Extractor & Meal Planner</h1>
+        </div>
+        <span id="statusBadge" class="status">Ready</span>
+      </header>
+
+      <nav class="tabs" aria-label="Recipe app tabs">
+        <button class="tab active" data-tab="extract">Extract Recipe</button>
+        <button class="tab" data-tab="history">Saved Recipes</button>
+      </nav>
+
+      <section id="extractTab" class="panel">
+        <form id="extractForm" class="url-form">
+          <input id="recipeUrl" type="url" required placeholder="https://www.allrecipes.com/recipe/23891/grilled-cheese-sandwich/" />
+          <button type="submit">Extract Recipe</button>
+        </form>
+        <div id="recipeResult" class="recipe-layout empty-state">Paste a recipe blog URL to begin.</div>
+      </section>
+
+      <section id="historyTab" class="panel hidden">
+        <div class="history-actions">
+          <button id="refreshHistory">Refresh</button>
+          <button id="generateMealPlan">Generate Meal Plan</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Select</th>
+                <th>Title</th>
+                <th>Cuisine</th>
+                <th>Difficulty</th>
+                <th>Date Extracted</th>
+                <th>Details</th>
+              </tr>
+            </thead>
+            <tbody id="historyBody"></tbody>
+          </table>
+        </div>
+        <div id="mealPlanResult" class="meal-plan"></div>
+      </section>
+    </main>
+
+    <dialog id="detailsModal">
+      <div class="modal-head">
+        <h2>Recipe Details</h2>
+        <button id="closeModal" aria-label="Close details modal">Close</button>
+      </div>
+      <div id="modalContent"></div>
+    </dialog>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
+

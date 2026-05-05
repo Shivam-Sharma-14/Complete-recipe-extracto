@@ -1,0 +1,46 @@
+{
+  "id": 3,
+  "url": "https://www.loveandlemons.com/pasta-primavera/",
+  "title": "Pasta Primavera",
+  "cuisine": "Italian",
+  "prep_time": "15 mins",
+  "cook_time": "20 mins",
+  "total_time": "35 mins",
+  "servings": 4,
+  "difficulty": "easy",
+  "ingredients": [
+    { "quantity": "12", "unit": "oz", "item": "pasta" },
+    { "quantity": "1", "unit": "cup", "item": "cherry tomatoes" },
+    { "quantity": "1", "unit": "cup", "item": "zucchini" },
+    { "quantity": "2", "unit": "tbsp", "item": "olive oil" },
+    { "quantity": "0.25", "unit": "cup", "item": "parmesan cheese" }
+  ],
+  "instructions": [
+    "Cook pasta until al dente.",
+    "Saute vegetables with olive oil until tender-crisp.",
+    "Toss pasta with vegetables and cheese.",
+    "Season and serve warm."
+  ],
+  "nutrition_estimate": {
+    "calories": 390,
+    "protein": "13g",
+    "carbs": "58g",
+    "fat": "12g"
+  },
+  "substitutions": [
+    "Use gluten-free pasta for a gluten-free version.",
+    "Replace parmesan with nutritional yeast for a vegan option.",
+    "Add chickpeas for more plant-based protein."
+  ],
+  "shopping_list": {
+    "pantry": ["pasta", "olive oil"],
+    "produce": ["cherry tomatoes", "zucchini"],
+    "dairy": ["parmesan cheese"]
+  },
+  "related_recipes": [
+    "Garlic Bread",
+    "Italian Green Salad",
+    "Minestrone Soup"
+  ]
+}
+

@@ -1,0 +1,47 @@
+{
+  "id": 2,
+  "url": "https://www.indianhealthyrecipes.com/paneer-butter-masala-restaurant-style/",
+  "title": "Paneer Butter Masala",
+  "cuisine": "Indian",
+  "prep_time": "15 mins",
+  "cook_time": "30 mins",
+  "total_time": "45 mins",
+  "servings": 4,
+  "difficulty": "medium",
+  "ingredients": [
+    { "quantity": "250", "unit": "g", "item": "paneer" },
+    { "quantity": "2", "unit": "tbsp", "item": "butter" },
+    { "quantity": "1", "unit": "cup", "item": "tomato puree" },
+    { "quantity": "1", "unit": "tsp", "item": "garam masala" },
+    { "quantity": "0.5", "unit": "cup", "item": "cream" }
+  ],
+  "instructions": [
+    "Saute spices and tomato puree until the sauce thickens.",
+    "Add paneer cubes and simmer gently.",
+    "Finish with cream and garam masala.",
+    "Serve hot with naan or rice."
+  ],
+  "nutrition_estimate": {
+    "calories": 420,
+    "protein": "16g",
+    "carbs": "18g",
+    "fat": "32g"
+  },
+  "substitutions": [
+    "Replace cream with cashew cream for a lighter dairy-free sauce.",
+    "Use tofu instead of paneer for a vegan variation.",
+    "Use olive oil instead of butter to reduce saturated fat."
+  ],
+  "shopping_list": {
+    "protein": ["paneer"],
+    "dairy": ["butter", "cream"],
+    "produce": ["tomato puree"],
+    "pantry": ["garam masala"]
+  },
+  "related_recipes": [
+    "Jeera Rice",
+    "Garlic Naan",
+    "Cucumber Raita"
+  ]
+}
+
